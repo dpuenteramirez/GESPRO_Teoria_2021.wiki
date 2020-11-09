@@ -3,4 +3,4 @@
 En esta wiki se irán tratando los diferentes temas tratados en las clases de teoría de la asignatura de gestión de proyectos del grado en Ingeniería Informática de la Universidad de Burgos.
 
 ## Temas
-* Tema 1: Gestión de proyectos ágil
+* [[Tema 1. Gestión de proyectos ágil ]]
