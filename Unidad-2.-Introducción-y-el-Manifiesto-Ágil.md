@@ -135,30 +135,40 @@ Tiene cuatro **pilares** o "patas" **fundamentales**:
 ------
 
 ### Introducción
+
 <p align="justify">
 La industria del desarrollo del software es bastante reciente en comparación con otra industria ya que esta se enmarca en un entorno muy cambiante tal y como dice la ley de Moore. Esta determina que con el paso de los años sucederá: </p>
-   * Incremento de la capacidad de operación 
-   * Miniaturización
-   * Reducción de costes en la producción de hardware
+
+* Incremento de la capacidad de operación. 
+* Miniaturización.
+* Reducción de costes en la producción de hardware.
+
 Además los continuos avances en los sistemas de comunicaciones determinan bastante el desarrollo.
+
 Todos estos avances desembocan en ordenadores más potentes, portables además de:
-   * Habilita la incorporación de sistemas más complejos.
-   * El desarrollo de software tiene su origen en el ámbito militar (como casi siempre) y en la banca.
-   * Pero pronto se extiende a muy diferentes ámbitos.
+
+* Habilita la incorporación de sistemas más complejos.
+* El desarrollo de software tiene su origen en el ámbito militar (como casi siempre) y en la banca.
+* Pero pronto se extiende a muy diferentes ámbitos.
+
 <p align="justify">
 En 1968 se produjo la crisis del software debido a que la ejecución de proyectos sea tardía, desbordamiento e costes y sin funcionar correctamente.
   <br>De todo ello nació la necesidad de definir unos estándares para la producción y mantenimiento de software dando lugar a la Ingeniería del Software: Aplicación de un enfoque sistemático, disciplinado y cuantificable al desarrollo y mantenimiento del software 
 La gestión de proyectos predictiva: se define como una disciplina formal de gestión basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles. Su principal criterio de éxito es obtener el producto definido, en tiempo previsto y con coste estimado asumiendo  un entorno estable y predecible para el desarrollo del proyecto 
-<br>Se esfuerza en mantener la planificación, presupuesto y recursos estimados y el desarrollo visto como una secuencia de fases: <p/>
+  <br>Se esfuerza en mantener la planificación, presupuesto y recursos estimados y el desarrollo visto como una secuencia de fases: </p>
+
    * Concepto
    * Análisis de requisitos
    * Diseño
    * Planificación
    * Desarrollo
    * Cierre
+
 <p align="justify">
 Producción basada en procesos la calidad de los resultados obtenidos va en función de la calidad de los procesos usados en el desarrollo del producto. Esto aporta ciertos beneficios como repetitividad de los resultados, escalabilidad, mejora continua (meta-procesos para mejorar la calidad y eficiencia de los procesos)  y Know-how propio.
 <br>Sin embargo , en este mundo, hay mas elementos que tener en cuenta que las fechas y los costes y los entornos no son estables ni predecibles. De esto nacen la gestión de proyectos ágil que se basan en el valor y flexibilidad para trabajar en un entorno cambiantes (como alternativas a la fuerte dependencia de las planificaciones detalladas de las metodologías formales).</p>
+
+
 
 
 
