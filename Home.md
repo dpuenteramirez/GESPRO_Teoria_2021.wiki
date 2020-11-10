@@ -4,3 +4,4 @@ En esta wiki se irán tratando los diferentes temas tratados en las clases de te
 
 ## UNIDADES
 * [[Unidad 1. Gestión de proyectos ágil ]]
+* [[Unidad 2. Introducción y el Manifiesto Ágil]]
