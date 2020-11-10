@@ -96,7 +96,7 @@ Tiene cuatro **pilares** o "patas" **fundamentales**:
 
 
 
-1. El **producto** funcionando:
+2. El **producto** funcionando:
 
    * La documentación sigue siendo necesaria.
    * Es preferible intercambiar opiniones o valoraciones sobre prototipos con alguna funcionalidad.
@@ -130,13 +130,72 @@ Tiene cuatro **pilares** o "patas" **fundamentales**:
 
 
 
-
-
-
-
-
 ## ANEXO
 
 ------
+
+### Introducción
+
+
+
+### 1. Las **personas** y sus interacciones
+
+<p align="justify">
+Valoramos más a los individuos y su
+interacción que a los procesos y las
+herramientas.
+  <br>Por supuesto que los procesos ayudan al trabajo.
+Son una guía de operación. Las herramientas
+mejoran la eficiencia, pero en trabajos que
+requieren conocimiento tácito, sin personas con
+conocimiento técnico y actitud adecuada, no
+producen resultados.
+  <br>Los procesos deben ser un soporte
+para guiar el trabajo. Deben adaptarse a la
+organización, a los equipos y a las personas; y no
+al revés. algunos defienden que se pueden conseguir 
+maravillosos resultados siguiendo procesos con 
+personas mediocres, y lo cierto es que este
+principio es peligroso cuando los trabajos
+necesitan creatividad e innovación. En este 
+tipo de proyectos es muy importante las 
+interacciones entre personas puesto que aportan 
+distintos puntos de vistas y conocimientos.
+</p>
+
+
+
+
+
+### 2. El **producto** funcionando
+
+<p align="justify">
+  El manifiesto ágil solo considera útil la documentación totalmente necesaria.
+Sabemos que los documentos proporcionan información util y relevante. Además en ocasiones, pueden incluso llegar a ser necesarios por motivos legales. Sin embargo, a la hora de desarrollar un producto software, es mas importante el software en si que su documentación.
+  <br>Para que nos hagamos una idea, es mucho mas facil anticipar como va a funcionar un producto software si creamos prototipos, vamos haciendo pruebas, etc. que si creamos n documento de requisitos muy detallado antes de empezar, por lo que esto suele ser a menudo una pérdida de tiempo.
+  <br>Por otra parte, entendemos que la documentación sirve para comunicar información entre los desarrolladores del producto. Sin embargo, la comunicación es mucho mejor si se hace de manera directa, de viva voz e interactuando con prototipos del producto. Además, crea barreras burocraticas entre departamentos y personas.
+  <br>Por eso, siempre que sea posible, se debe reducir al mínimo indispensable el uso
+de documentación. Lo ideal es eliminar toda aquella que consuma trabajo sin
+aportar un valor directo al producto.
+</p>
+
+
+
+### 3. **Colaboración** con el cliente
+
+
+
+### 4. Respuesta al cambio 
+
+
+
+
+
+
+
+## BIBLIOGRAFÍA
+Palacio, J. & Ruata C. (2011) Scrum Manager Gestión de Proyectos. Safe Creative.
+
+
 
 
