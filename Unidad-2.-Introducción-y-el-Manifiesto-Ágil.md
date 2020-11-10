@@ -75,7 +75,7 @@
 
 
 
-### 2. El Manifiesto Ágil.
+### 2. El Manifiesto Ágil.
 
 -------
 
