@@ -132,6 +132,7 @@
 <p align="justify">
 La industria del desarrollo del software es bastante reciente en comparación con otra industria ya que esta se enmarca en un entorno muy cambiante tal y como dice la ley de Moore. Esta determina que con el paso de los años sucederá: </p>
 
+
 <ul>
 <li>Incremento de la capacidad de operación. </li>
 <li>Miniaturización.</li>
@@ -150,6 +151,7 @@ En 1968 se produjo la crisis del software debido a que la ejecución de proyecto
 La gestión de proyectos predictiva: se define como una disciplina formal de gestión basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles. Su principal criterio de éxito es obtener el producto definido, en tiempo previsto y con coste estimado asumiendo  un entorno estable y predecible para el desarrollo del proyecto 
   <br>Se esfuerza en mantener la planificación, presupuesto y recursos estimados y el desarrollo visto como una secuencia de fases: </p>
 
+
 <ul>
 <li>Concepto</li>
 <li>Análisis de requisitos</li>
@@ -161,6 +163,7 @@ La gestión de proyectos predictiva: se define como una disciplina formal de ges
 <p align="justify">
 Producción basada en procesos la calidad de los resultados obtenidos va en función de la calidad de los procesos usados en el desarrollo del producto. Esto aporta ciertos beneficios como repetitividad de los resultados, escalabilidad, mejora continua (meta-procesos para mejorar la calidad y eficiencia de los procesos)  y Know-how propio.
 <br>Sin embargo , en este mundo, hay mas elementos que tener en cuenta que las fechas y los costes y los entornos no son estables ni predecibles. De esto nacen la gestión de proyectos ágil que se basan en el valor y flexibilidad para trabajar en un entorno cambiantes (como alternativas a la fuerte dependencia de las planificaciones detalladas de las metodologías formales).</p>
+
 
 
 
@@ -194,6 +197,7 @@ distintos puntos de vistas y conocimientos.
 
 
 
+
 <h3 id="2-el-producto-funcionando">2. El <strong>producto</strong> funcionando</h3>
 <p align="justify">
   El manifiesto ágil solo considera útil la documentación totalmente necesaria.
@@ -208,6 +212,10 @@ aportar un valor directo al producto.
 
 
 <h3 id="3-colaboraci-n-con-el-cliente">3. <strong>Colaboración</strong> con el cliente</h3>
+
+<p align="justify">La colaboración con el cliente es más que la negociación de un contrato. Un contrato no aporta valor al producto, solo refleja las responsabilidades de las diferentes partes.
+  <br>Una de las mejores formas de desarrollar un producto es recibir feedback directo a la vez que se desarrolla para así mejorar los requisitos de este, ya que dependiendo del proyecto pueden ser muy inestables. Lo mejor para el proyecto es una implicación y colaboración directa por parte del cliente, no una contractual. A ser posible, esta colaboración debe ser mediante conversaciones cara a cara, de forma que la comprensión entre las dos partes sea óptima y el equipo de desarrollo entienda perfectamente las ideas del cliente para así poder contentarle.</p>
+
 <h3 id="4-respuesta-al-cambio">4. Respuesta al cambio</h3>
 <h4 id="-tipos-de-respuesta-ante-un-riesgo-"><strong>Tipos de respuesta ante un riesgo</strong></h4>
 <p align="jusify">Las estrategias de respuesta al riesgo son las acciones que podemos emplear para minimizar los efectos negativos, y mejorar las oportunidades que afecten a los objetivos del proyecto.</p>
@@ -233,6 +241,7 @@ aportar un valor directo al producto.
 <p align="justify"> 
   <br><br> <u><strong> Riesgos Positivos. Oportunidades </strong></u>
   <br>Las estrategias de respuesta positiva al riesgo, aquellas cuyo objetivo es aumentar la posibilidad de que ocurra el riesgo son esenciales.</p>
+
 
 
 <ul>
