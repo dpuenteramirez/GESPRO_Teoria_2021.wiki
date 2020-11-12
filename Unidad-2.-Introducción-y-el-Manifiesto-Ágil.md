@@ -221,7 +221,55 @@ aportar un valor directo al producto.
 
 ### 4. Respuesta al cambio 
 
+#### **Tipos de respuesta ante un riesgo**
 
+![img](file:///C:/Users/davhe/AppData/Local/Temp/msohtmlclip1/01/clip_image002.jpg)Las estrategias de respuesta al riesgo son las acciones que podemos emplear para minimizar los efectos negativos, y mejorar las oportunidades que afecten a los objetivos del proyecto.
+
+##### <u>**Riesgos Negativos**.</u>
+
+-**Evitar**
+
+Consiste en eliminar la amenaza, eliminando la causa. 
+
+-**Mitigar**
+
+Consiste en disminuir la probabilidad de ocurrencia y/o el impacto del riesgo. 
+
+**-Transferir**
+
+Consiste en trasladar el impacto negativo del riesgo hacia un tercero. 
+
+**-Aceptar**
+
+En esta respuesta, se aceptan las consecuencias del riesgo, por lo que no se realiza ninguna acción para gestionarlo. 
+
+**-Escalar**
+
+Esta estrategia se utiliza cuando el director de un proyecto no tiene la autoridad, el conocimiento o los recursos necesarios para gestionar un riesgo. 
+
+##### <u>**Riesgos Positivos. Oportunidades**</u>
+
+Las estrategias de respuesta positiva al riesgo, aquellas cuyo objetivo es aumentar la posibilidad de que ocurra el riesgo son esenciales.
+
+**-Explotar.**
+
+En este tipo de respuesta al riesgo, se asegura de que la oportunidad se realice. 
+
+-**Compartir**
+
+Esta estrategia de respuesta al riesgo,se utiliza en situaciones en las que no somos capaces de aprovechar una oportunidad con nuestros recursos y nos asociamos con otra persona o compañía mejor capacitada.
+
+-**Mejorar**
+
+Esta estrategia se utiliza para aumentar la probabilidad y/o el impacto de una oportunidad. 
+
+-**Aceptar**.
+
+Esta estrategia de respuesta al riesgo es común para ambos tipos de riesgos y se utiliza cuando el costo de la respuesta es alto y hay pocas posibilidades de que ocurra.
+
+-**Escalar**
+
+Esta estrategia se utiliza cuando hay una oportunidad y no puede gestionarla, ya que carece de la autoridad o el conocimiento para aprovechar esta oportunidad.
 
 
 
