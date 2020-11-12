@@ -223,9 +223,9 @@ aportar un valor directo al producto.
 
 #### **Tipos de respuesta ante un riesgo**
 
-![img](file:///C:/Users/davhe/AppData/Local/Temp/msohtmlclip1/01/clip_image002.jpg)Las estrategias de respuesta al riesgo son las acciones que podemos emplear para minimizar los efectos negativos, y mejorar las oportunidades que afecten a los objetivos del proyecto.
+Las estrategias de respuesta al riesgo son las acciones que podemos emplear para minimizar los efectos negativos, y mejorar las oportunidades que afecten a los objetivos del proyecto.
 
-##### <u>**Riesgos Negativos**.</u>
+<u>**Riesgos Negativos**.</u>
 
 -**Evitar**
 
@@ -247,7 +247,7 @@ En esta respuesta, se aceptan las consecuencias del riesgo, por lo que no se rea
 
 Esta estrategia se utiliza cuando el director de un proyecto no tiene la autoridad, el conocimiento o los recursos necesarios para gestionar un riesgo. 
 
-##### <u>**Riesgos Positivos. Oportunidades**</u>
+<u>**Riesgos Positivos. Oportunidades**</u>
 
 Las estrategias de respuesta positiva al riesgo, aquellas cuyo objetivo es aumentar la posibilidad de que ocurra el riesgo son esenciales.
 
