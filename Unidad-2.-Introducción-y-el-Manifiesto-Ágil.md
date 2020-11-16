@@ -94,7 +94,7 @@
 <li>Los procesos y herramientas mejoran la eficiencia.</li>
 <li>Sin personas con conocimiento técnico y una actitud adecuada, <u>no se producen resultados</u>.</li>
 </ul>
-<p><img src="https://github.com/dpr1005/GESPRO_Teoria_2021/blob/main/pics/Unidad2/Pilar1.png" alt="Interacción entre personas." width="1900" height="700"></p>
+<p><img src="pics/Unidad2/Pilar1.png" alt="Interacción entre personas." width="1900" height="700"></p>
 </li>
 </ol>
 <ol>
