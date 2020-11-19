@@ -1,5 +1,9 @@
+# Nuevo escenario y Gestion de proyectos Agiles
+## objetivos
+
+
 rene
-# INTRODUCCION
+## INTRODUCCION
 En este tema vamos a ver los principales conceptos de la gestión de proyectos clásica, su definición y sus características. 
 Asimismo, introduciremos un nuevo escenario de gestión en entornos más rápidos e inestables, veremos sus características y profundizaremos en el “campo scrum”.
 También empezamos a ampliar el concepto de la gestión de proyectos ágil, que se basa principalmente en el concepto de adaptación. Veremos sus objetivos, sus preferencias, y los principales modelos de gestión.
@@ -62,3 +66,9 @@ En la gestión de proyectos clásica, podemos encontrar las principales caracter
 ********Introducir fotos de la diapositiva 4 **********
 
 
+anexo
+
+
+
+<h2 id="bibliograf-a">BIBLIOGRAFÍA</h2>
+<p>Palacio, J. &amp; Ruata C. (2011) Scrum Manager Gestión de Proyectos. Safe Creative.</p>
