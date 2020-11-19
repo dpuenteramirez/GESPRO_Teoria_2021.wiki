@@ -1,21 +1,23 @@
 # Nuevo escenario y Gestion de proyectos Agiles
-## objetivos
+## Objetivos:
+* ### Conocer distintos escenarios actuales 
+* ### Conocer mas sobre el concepto de gestion de procesos clasica
+* ### Ampliar el concepto de gestion Agil de procesos
 
 
-rene
 ## INTRODUCCION
 En este tema vamos a ver los principales conceptos de la gestión de proyectos clásica, su definición y sus características. 
 Asimismo, introduciremos un nuevo escenario de gestión en entornos más rápidos e inestables, veremos sus características y profundizaremos en el “campo scrum”.
 También empezamos a ampliar el concepto de la gestión de proyectos ágil, que se basa principalmente en el concepto de adaptación. Veremos sus objetivos, sus preferencias, y los principales modelos de gestión.
 
-raul
-La gestión ágil de proyectos es un conjunto de metodologías para el desarrollo de proyectos que requieren una especial rapidez y flexibilidad en su proceso. Los miembros del equipo trabajan en pequeñas fases y equipos, sobre actualizaciones concretas del producto. Después, se testea cada actualización en función de las necesidades del cliente. Muchas veces es necesario ir probando las distintas funcionalidades del servicio sobre la marcha y medir si está funcionando o no, para acabar ofreciendo una solución final.
+
+La **gestión ágil de proyectos** es un conjunto de metodologías para el desarrollo de proyectos que requieren una especial rapidez y flexibilidad en su proceso. Los miembros del equipo trabajan en pequeñas fases y equipos, sobre actualizaciones concretas del producto. Después, se testea cada actualización en función de las necesidades del cliente. Muchas veces es necesario ir probando las distintas funcionalidades del servicio sobre la marcha y medir si está funcionando o no, para acabar ofreciendo una solución final.
 
 Estas metodologías ágiles son especialmente adecuadas para empresas y sectores involucrados en contextos de cambio constante. Es decir, en proyectos especialmente complejos o situaciones de urgencia donde no contamos con el tiempo necesario para desarrollar el proyecto de forma convencional. Fomentan el trabajo en equipo y la colaboración con el cliente, y la mejora continua de las propiedades del producto mejora el resultado final, además de reducir el tiempo de salida al mercado.
 
 
-juanlu
-Las características del escenario en el que nos encontramos hoy en día:
+
+Las **características del escenario** en el que nos encontramos hoy en día:
 * Lanzamiento constante de novedades (El entorno tecnológico es muy inestable. Es preferible lanzar las novedades (versiones beta) y dejarlas evolucionar dentro del propio mercado.)
 * Reducción del tiempo de desarrollo
 * Cambios y mejoras rápidas
@@ -29,7 +31,7 @@ El desarrollo del proyecto se puede realizar en varios escenarios pero actualmen
 * Solapado: Está en proceso de desarrollo y parte de la idea de que:  “El producto emerge de la interacción constante de un equipo multidisciplinar que trabaja conjuntamente desde el inicio hasta el fin” (campo de scrum)
 El desarrollo ágil se diferencia del tradicional en :
 
-*****************tabla
+![](https://github.com/dpr1005/GESPRO_Teoria_2021/blob/main/pics/Unidad3/tabla%20agil.PNG?raw=true)
 
 Características de “campo de scrum”:
 * Incertidumbre: No hay plan detallado sino una meta genérica que alcanzar
@@ -38,10 +40,7 @@ Características de “campo de scrum”:
 * Difusión y transferencia del conocimiento: Equipos multidisciplinares donde todos los miembros aportan a los demás y aprenden de los demás
 
 
-
-
-tamu
-Concepto clasico de gestión de proyectos
+**Concepto clasico de gestión de proyectos**
 
 Consideramos un proyecto como una construcción de un resultado único, en unas fechas previstas y con unos recursos previstos de antemano.
 
@@ -63,10 +62,12 @@ En la gestión de proyectos clásica, podemos encontrar las principales caracter
 	Tercero: Mantener los recursos planificados, si sobrepasarnos en ellos, lo que podria suponer un sobrecoste.
 
 * Entendemos, por tanto, que est gestión de proyectos tiene un ciclo de vida que está formado por una secuencia de fases
-********Introducir fotos de la diapositiva 4 **********
+![](https://github.com/dpr1005/GESPRO_Teoria_2021/blob/main/pics/Unidad3/diap4.PNG?raw=true)
 
 
-anexo
+
+## Anexo
+
 
 
 
