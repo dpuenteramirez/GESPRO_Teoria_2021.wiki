@@ -78,6 +78,8 @@ Creación / Edición de columnas, organización personal de las mismas
 Las tareas se representan por tarjetas/ posit que son las que se despliegan en el tablero. Estas deben ser desplazadas solo por el creador/responsable  de la tarea. Su funcionamiento es muy sencillo.
 
 # TRELLO EJEMPLO TFG
+![](https://github.com/dpr1005/GESPRO_Teoria_2021/blob/main/pics/Unidad4/To do.PNG?raw=true)
 
+![](https://github.com/dpr1005/GESPRO_Teoria_2021/blob/main/pics/Unidad4/Done.PNG?raw=true)
 <h2 id="bibliograf-a">BIBLIOGRAFÍA</h2>
 <p>Palacio, J. &amp; Ruata C. (2011) Scrum Manager Gestión de Proyectos. Safe Creative.</p>
