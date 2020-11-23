@@ -75,6 +75,9 @@ Creación / Edición de columnas, organización personal de las mismas
 * “En Progreso”: tareas que están actualmente en desarrollo
 * (Opcional) “Revisión”: tareas ya terminadas por la persona encargada de hacerlas, pero que el responsable del proyecto aún debe revisar
 * “Terminado”: tareas ya finalizadas 
-Las tareas se representan por tarjetas/ posit que son las que se despliegan en el tablero. Estas deben ser desplazadas solo por el creador/responsable  de la tarea. Su funcionamiento es muy sencillo 
+Las tareas se representan por tarjetas/ posit que son las que se despliegan en el tablero. Estas deben ser desplazadas solo por el creador/responsable  de la tarea. Su funcionamiento es muy sencillo.
+
+# TRELLO EJEMPLO TFG
+
 <h2 id="bibliograf-a">BIBLIOGRAFÍA</h2>
 <p>Palacio, J. &amp; Ruata C. (2011) Scrum Manager Gestión de Proyectos. Safe Creative.</p>
