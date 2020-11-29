@@ -9,6 +9,8 @@ Como método ágil: es un modo de desarrollo adaptable (se va adaptando a los ca
 
 # Reglas de Scrum
 
+![](https://github.com/dpr1005/GESPRO_Teoria_2021/blob/main/pics/Unidad5/Captura%20de%20pantalla%202020-11-29%20185609.png?raw=true)
+
 ## Roles
 Todas las personas implicadas con el proyecto tienen, según sus roles, diferentes niveles de compromiso y responsabilidad.
 ### Propietario del producto
