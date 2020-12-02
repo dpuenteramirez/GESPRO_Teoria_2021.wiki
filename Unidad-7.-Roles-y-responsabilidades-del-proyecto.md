@@ -42,4 +42,16 @@ Al igual que con el propietario, el equipo de desarrollo también tiene que cump
 * Se tiene que respetar la opinión de cada uno de los miembros al igual que se deben tener en cuenta las aportaciones de todos los miembros.
 * Todos deben conocer el modelo SCRUM.
 
+## SCRUM MASTER
+
+Esta persona es el responsable del funcionamiento del modelo SCRUM en el proyecto, y algunos de las tareas que realiza son las siguientes:
+* Encargado de la asesoría y de la formación tanto del propietario como todo el equipo del proyecto.
+* Revisa y valida la pila del producto.
+* Esta encargado de moderar las reuniones entre los integrantes del equipo y el propietario.
+* En caso de que haya algún impedimento, esta persona es la encargada de que no entorpezcan en la ejecución de las tareas.
+* Gestiona la dinámica del grupo y en caso de que se genere algún conflicto, es el encargado de solucionarlo.
+* Siempre tiene que estar diseñando y mejorando las practicas SCRUM en la organización.
+Este rol es establecido a uno de los integrantes del proyecto, para saber a quien se debe entregar este puesto hay que tener en cuenta lo siguiente:
+* Se suele asignar al líder del grupo en las organizaciones con experiencia en agilidad.
+* Es normal que este puesto sea asumido por un puesto especifico dentro de la organización.
 
